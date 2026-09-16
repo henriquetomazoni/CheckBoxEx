@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CheckBoxEx.MainPage"
+             Title="Minhas Tarefas"
+             BackgroundColor="White">
+
+    <Grid Padding="24"
+          RowSpacing="18"
+          RowDefinitions="Auto,Auto,*,Auto">
+
+        <Label Grid.Row="0"
+               Text="Minhas Tarefas"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="Black" />
+
+        <Grid Grid.Row="1"
+              ColumnDefinitions="*,Auto"
+              ColumnSpacing="10">
+
+            <Entry x:Name="TarefaEntry"
+                   Grid.Column="0"
+                   Placeholder="Digite uma tarefa"
+                   FontSize="16"
+                   ReturnType="Done" />
+
+            <Button Grid.Column="1"
+                    Text="Adicionar"
+                    Clicked="Adicionar_Clicked"
+                    BackgroundColor="#2563EB"
+                    TextColor="White"
+                    CornerRadius="10"
+                    Padding="18,10" />
+
+        </Grid>
+
+        <ScrollView Grid.Row="2">
+
+            <VerticalStackLayout x:Name="ListaTarefas"
+                                 Spacing="10" />
+
+        </ScrollView>
+
+        <Label Grid.Row="3"
+               x:Name="ContadorLabel"
+               Text="0 de 0 tarefas concluídas"
+               FontSize="15"
+               HorizontalOptions="Center"
+               TextColor="Gray" />
+
+    </Grid>
+
+</ContentPage>
